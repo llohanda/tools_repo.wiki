@@ -11,3 +11,7 @@ _Task 3.1_
   - [Remaining problems](https://github.com/chocochino/tools_repo/wiki/Autofixes#remaining-problems)
 
 _Task 3.2_
+- [Manual lint removal result](https://github.com/chocochino/tools_repo/wiki/coala-Report#manual-lint-removal-results)
+  - [File types](https://github.com/chocochino/tools_repo/wiki/coala-Report#file-types)
+  - [Analysis](https://github.com/chocochino/tools_repo/wiki/coala-Report#analysis)
+  - [Error log (none)](https://github.com/chocochino/tools_repo/wiki/coala-Report#error-log)
