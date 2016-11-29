@@ -1,3 +1,27 @@
+# Manual lint removal results
+
+<https://travis-ci.org/chocochino/tools_repo/builds/179665943>  
+<https://github.com/chocochino/tools_repo/commit/02cce86dfbcdef36bae2e5b4cc0c3c5c66124423>  
+Status: Green ![](https://travis-ci.org/chocochino/tools_repo.svg?branch=dnm-coala-ci-manual-fixes)
+
+## File types
+
+Which file types did you succeed to lint (clean)? .yml, .md
+
+Which file types still have errors? none
+
+Which bears still report errors? none
+
+## Analysis
+
+- LinkInvalidBear
+  - Fixed by adding regex into configuration
+  - In case of Travis CI configuration file, this was done by remove the invalid link since it was not needed anymore. This also fix error outputted by LineLengthBear
+
+## Error log
+
+(No errors)
+
 # Initial findings
 
 https://travis-ci.org/chocochino/tools_repo/builds/179638348
@@ -11501,25 +11525,3 @@ The code does not comply to PEP8.
 | 177|    |-                      auto_topic=False,
 | 178|    |-                      draft=False,
 | 179|    |-                      dest_branch=None):
-
-# Manual lint removal results
-
-<https://travis-ci.org/chocochino/tools_repo/builds/179665943>  
-<https://github.com/chocochino/tools_repo/commit/94bd05ebd5817a4bb42fa7675efac34f9b43c649>  
-_Status:_ Green ![](https://travis-ci.org/chocochino/tools_repo.svg?branch=dnm-coala-ci-manual-fixes)
-
-## File types
-
-Which file types did you succeed to lint (clean)? .yml
-
-Which file types still have errors? none
-
-Which bears still report errors? none
-
-## Analysis
-
-(no errors)
-
-## Error log
-
-(no errors)
