@@ -1,9 +1,3 @@
-- [Autofixes](https://github.com/chocochino/tools_repo/wiki/Autofixes#autofixes)
-  - [apply-patches-sans-whitespace-changes.diff](https://github.com/chocochino/tools_repo/wiki/Autofixes#apply-patches-sans-whitespace-changesdiff)
-  - [apply-patches-with-whitespace-changes.diff](https://github.com/chocochino/tools_repo/wiki/Autofixes#apply-patches-with-whitespace-changesdiff)
-  - [Automatically fixed problems](https://github.com/chocochino/tools_repo/wiki/Autofixes#automatically-fixed-problems)
-  - [Remaining problems](https://github.com/chocochino/tools_repo/wiki/Autofixes#remaining-problems)
-
 # Autofixes
 
 ## Automatically fixed problems
@@ -14606,7 +14600,4 @@ index 751a202..fe6895a 100644
 +                     help='does not display the diff in color.')
 +        p.add_option('--pretty-format',
 +                     dest='pretty_format', action='store',
-+                     metavar='<FORMAT>',
-+                     help='print the log using a custom git pretty format string')
-+
-+    def _p
++              
