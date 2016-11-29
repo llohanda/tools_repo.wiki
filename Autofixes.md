@@ -2,6 +2,7 @@
   - [apply-patches-sans-whitespace-changes.diff](https://github.com/chocochino/tools_repo/wiki/Autofixes#apply-patches-sans-whitespace-changesdiff)
   - [apply-patches-with-whitespace-changes.diff](https://github.com/chocochino/tools_repo/wiki/Autofixes#apply-patches-with-whitespace-changesdiff)
   - [Automatically fixed problems](https://github.com/chocochino/tools_repo/wiki/Autofixes#automatically-fixed-problems)
+  - [Remaining problems](https://github.com/chocochino/tools_repo/wiki/Autofixes#remaining-problems)
 
 # Autofixes
 
@@ -13,6 +14,7 @@
 - Python
   - Line length exceeded maximum
   - Indentation less than 4 spaces
+  - Remove backslashes
 
 ## Remaining problems
 
@@ -14607,15 +14609,4 @@ index 751a202..fe6895a 100644
 +                     metavar='<FORMAT>',
 +                     help='print the log using a custom git pretty format string')
 +
-+    def _printRawDiff(self, diff):
-+        for project in diff['added']:
-+            self.printText("A %s %s" % (project.relpath, project.revisionExpr))
-+            self.out.nl()
-+
-+        for project in diff['removed']:
-+            self.printText("R %s %s" % (project.relpath, project.revisionExpr))
-+            self.out.nl()
-+
-+        for project, otherProject in diff['changed']:
-+            self.printText("C %s %s %s" % (project.relpath, project.revisionExpr,
-+           
++    def _p
