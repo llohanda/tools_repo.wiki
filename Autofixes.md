@@ -1,8 +1,28 @@
 - [Autofixes](https://github.com/chocochino/tools_repo/wiki/Autofixes#autofixes)
   - [apply-patches-sans-whitespace-changes.diff](https://github.com/chocochino/tools_repo/wiki/Autofixes#apply-patches-sans-whitespace-changesdiff)
   - [apply-patches-with-whitespace-changes.diff](https://github.com/chocochino/tools_repo/wiki/Autofixes#apply-patches-with-whitespace-changesdiff)
+  - [Automatically fixed problems](https://github.com/chocochino/tools_repo/wiki/Autofixes#automatically-fixed-problems)
 
 # Autofixes
+
+## Automatically fixed problems
+
+- Markdown
+  - Lack of back ticks for code snippets
+  - Lack of `<>` for links
+- Python
+  - Line length exceeded maximum
+  - Indentation less than 4 spaces
+
+## Remaining problems
+
+- YAML
+  - Missing document start "---"
+  - Missing new line at end of file
+  - Broken link
+  - Line length > 80
+- Markdown
+  - Broken link
 
 ## apply-patches-sans-whitespace-changes.diff
 
@@ -14598,5 +14618,4 @@ index 751a202..fe6895a 100644
 +
 +        for project, otherProject in diff['changed']:
 +            self.printText("C %s %s %s" % (project.relpath, project.revisionExpr,
-+                                           otherProject.revisionExpr))
-         
++           
