@@ -1,7 +1,7 @@
 # Manual lint removal results
 
-<https://travis-ci.org/chocochino/tools_repo/builds/179665943>  
-<https://github.com/chocochino/tools_repo/commit/02cce86dfbcdef36bae2e5b4cc0c3c5c66124423>  
+<https://travis-ci.org/chocochino/tools_repo/builds/180414320>  
+<https://github.com/chocochino/tools_repo/commit/baea0f00a1b3f0cda291846df93a3f8f286d0dad>  
 Status: Green ![](https://travis-ci.org/chocochino/tools_repo.svg?branch=dnm-coala-ci-manual-fixes)
 
 ## File types
@@ -11509,19 +11509,4 @@ The code does not comply to PEP8.
 | 161|    |-  def unabbrev_commits(self):
 | 162|    |-    r = dict()
 | 163|    |-    for commit in self.project.bare_git.rev_list(not_rev(self.base),
-| 164|    |-                                                 R_HEADS + self.name,
-| 165|    |-                                                 '--'):
-| 166|    |-      r[commit[0:8]] = commit
-| 167|    |-    return r
-| 168|    |-
-| 169|    |-  @property
-| 170|    |-  def date(self):
-| 171|    |-    return self.project.bare_git.log('--pretty=format:%cd',
-| 172|    |-                                     '-n', '1',
-| 173|    |-                                     R_HEADS + self.name,
-| 174|    |-                                     '--')
-| 175|    |-
-| 176|    |-  def UploadForReview(self, people,
-| 177|    |-                      auto_topic=False,
-| 178|    |-                      draft=False,
-| 179|    |-                      dest_branch=None):
+| 164|    |-                        
